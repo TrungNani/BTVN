@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trung Siu Cấp Làm Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+    <div id="profile-card">
+    <!-- Header Section -->
+        <div class="header-section">
+        <div class="avatar">
+            <img src="https://scontent.fsgn2-8.fna.fbcdn.net/v/t39.30808-6/486669832_3642986605992501_6578569834156123751_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=8ABBSMBGnbEQ7kNvwFqFwhw&_nc_oc=AdnLeXoJstv0X6rgb-trwFQmZO7Ftx25r20eGalkPLmfZE7tPNA_BlD7wJq8FtXhL6o&_nc_zt=23&_nc_ht=scontent.fsgn2-8.fna&_nc_gid=UI2T2tHzqNQk1wkSJWG1MQ&oh=00_AffgAGIwuTqFvwir_fChv5emVfSprjNl9HD11EKU8zWvxA&oe=6907CA77" class="avatar-icon" viewBox="0 0 24 24" fill="currentColor"></div>
+            <h1 id="user-name">Lê Quách Hoài Trung</h1>
+            <p id="user-title">Sinh Viên ĐH Khoa Học Tự Nhiên</p>
+        </div>
+
+    <!-- Bio Section -->
+        <div class="content-section">
+            <h2>Ý Nghĩa Web</h2>
+            <p id="user-bio" style="width: 500px;">Chỉ để làm ra 1 chiếc web đơn giản ^^</p>
+        </div>
+
+    <!-- Hobby Section -->
+        <div class="content-section">
+            <h2>Sở Thích</h2>
+            <div id="skill-list">
+            </div>
+        </div>
+    <!-- Widget Thời Tiết -->
+        <div class="content-section">
+            <button class="toggle-header" data-target="weather-content-wrapper">
+                <span class="toggle-title">Thời Tiết Tại TP. Hồ Chí Minh</span>
+                <span class="toggle-icon">+</span>
+            </button>
+            
+            <div id="weather-content-wrapper" class="collapsible-content">
+                <div class="widget-container">
+                    <div id="weather-output" class="widget-output">
+                        Nhấn "Cập nhật" để xem thời tiết hiện tại.
+                    </div>
+                    <div style="text-align: center; margin-top: 1rem;">
+                        <button id="update-weather-button" class="widget-button">
+                            Cập nhật
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <!-- Widget Quy Đổi Tiền Tệ -->
+        <div class="content-section">
+            <button class="toggle-header" data-target="currency-content-wrapper">
+                <span class="toggle-title">Quy Đổi Tiền Tệ (USD -> VND)</span>
+                <span class="toggle-icon">+</span>
+            </button>
+
+            <div id="currency-content-wrapper" class="collapsible-content">
+                <div class="widget-container">
+                    <div class="currency-controls">
+                        <input type="number" id="usd-input" placeholder="Nhập số USD (ví dụ: 10)">
+                        <button id="convert-button" class="widget-button">
+                            Quy Đổi
+                        </button>
+                    </div>
+                    <div id="vnd-output" class="widget-output">
+                        Kết quả sẽ hiển thị ở đây
+                    </div>
+                </div>
+            </div>
+        </div>
+    <!-- Contact Button -->
+        <div class="contact-area">
+            <button id="contact-button">
+                Liên Hệ Với Tôi
+            </button>
+        </div>
+    </div>
+    
+    <!-- Custom Message Box (Modal) -->
+    <div id="message-box">
+        <div id="message-content">
+            <h3>Thông Báo</h3>
+            <p id="message-text"></p>
+            <button onclick="closeMessageBox()">
+                Đóng
+            </button>
+        </div>
+    </div>        
+    </center>
+    <script src="main.js"></script>
+</body>
+</html>
